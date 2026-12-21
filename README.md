@@ -4,7 +4,7 @@
 
 Rome Classic HD keeps the familiar red and gold menus, parchment scrolls and marble panels of the original game. The artwork has been reworked for modern displays, from the faction emblems on the campaign screen to the individual soldiers on the recruitment cards.
 
-![The red and gold main menu with Roman standards and laurel highlights](main-menu.png)
+![The red and gold main menu with Roman standards and laurel highlights](screenshots/main-menu.png)
 
 ## From faction selection to the battlefield
 
@@ -12,23 +12,23 @@ Rome Classic HD keeps the familiar red and gold menus, parchment scrolls and mar
 
 The Imperial Campaign opens in 270 BC. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview and a leader portrait.
 
-![The House of Julii selected on the Imperial Campaign map alongside 20 faction emblems](imperial-campaign.png)
+![The House of Julii selected on the Imperial Campaign map alongside 20 faction emblems](screenshots/imperial-campaign.png)
 
 ### Build and recruit in Arretium
 
 Open a building scroll to see the new illustrations alongside the original construction choices. The Shrine of Jupiter is shown here with its public order bonuses.
 
-![Shrine of Jupiter illustration and the construction panel in Arretium](construction.png)
+![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
 
 The recruitment cards use the same poses and equipment as the larger unit illustrations. The Town Watch keeps its red tunic, tall shield and spear in both views.
 
-![Town Watch statistics and the Julii recruitment roster](recruitment.png)
+![Town Watch statistics and the Julii recruitment roster](screenshots/recruitment.png)
 
 ### Take command
 
 The battle interface brings the same marble finish to the minimap, unit cards and command buttons. REX provides the enhanced terrain and water settings.
 
-![Julii cavalry and infantry approaching a coastal settlement with the battle interface visible](battle.png)
+![Julii cavalry and infantry approaching a coastal settlement with the battle interface visible](screenshots/battle.png)
 
 ## What stays classic
 
