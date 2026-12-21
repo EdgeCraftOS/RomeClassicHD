@@ -2,7 +2,7 @@
 
 **A visual remaster of the original Rome: Total War Gold for REX.**
 
-Rome Classic HD keeps the familiar red and gold menus, parchment scrolls and marble panels of the original game. The artwork has been reworked for modern displays, from the faction emblems on the campaign screen to the individual soldiers on the recruitment cards.
+What started as a personal project to remaster buildings and units, quickly threw me inside the Complete Remaster interface rabbithole. Rome Classic HD updates the textures of thousands of elements including the Main Menu, Units, Buildings, Generals & Agent, Events with all their images and many more. 
 
 ![The red and gold main menu with Roman standards and laurel highlights](screenshots/main-menu.png)
 
@@ -10,13 +10,13 @@ Rome Classic HD keeps the familiar red and gold menus, parchment scrolls and mar
 
 ### Choose a faction
 
-The Imperial Campaign opens in 270 BC. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview and a leader portrait.
+The Imperial Campaign opens in 270 BC. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview, a leader portrait and a short description.
 
 ![The House of Julii selected on the Imperial Campaign map alongside 20 faction emblems](screenshots/imperial-campaign.png)
 
-### Build and recruit in Arretium
+### Build and Recruit.
 
-Open a building scroll to see the new illustrations alongside the original construction choices. The Shrine of Jupiter is shown here with its public order bonuses.
+You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied accross all factions and cultures. 
 
 ![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
 
@@ -32,11 +32,10 @@ The battle interface brings the same marble finish to the minimap, unit cards an
 
 ## What stays classic
 
-- Original starting territories, recruitment times, construction times and army movement.
-- Original squalor penalties and barbarian settlement limits.
-- Rome remains under Senate control, with the three Roman houses tied to the Senate.
+- Faction starting videos
+- Gameplay Mechanics
+- Tertain map and textures (which are handled by REX and i would rather not touch those since they were enhanced in the latest patch)
 
-The expanded faction unlock list and REX options for conversion and downgrading are intentional additions.
 
 ## Playable download
 
@@ -47,14 +46,9 @@ The expanded faction unlock list and REX options for conversion and downgrading 
 3. In Steam, open **Properties → Launch Options** for the entry that launches REX and add `-mod:RomeClassicHD`. If your Steam entry opens RomeTW.exe, add REX.exe as a non-Steam game and use that entry.
 4. Start a new Imperial Campaign. To disable the mod, remove the launch argument.
 
-## Source and requirements
-
-**[Download the source archive](RomeClassicHD-source.zip)** · [Source notes and credits](#credits)
-
-The source archive contains scripts, configuration, campaign data, interface layouts and tests. It excludes the HD art pack, fonts, videos, personal saves and binaries. **The archive alone is not playable.**
 
 The complete mod requires the English Steam edition of **Rome: Total War Gold** and **REX**. With the full build installed, place the `RomeClassicHD` folder beside `REX.exe` and launch REX with `-mod:RomeClassicHD`. Start a new Imperial Campaign to use the campaign settings.
 
 ## Credits
 
-Rome Classic HD is an unofficial fan project. The visual work includes adaptations of [AHAHAC’s Original Units Cards Upscaled](https://steamcommunity.com/sharedfiles/filedetails/?id=2472502152). The source archive includes the Cinzel and Noto font notices and additional references. Rights to the original game and third-party material remain with their respective owners.
+Rome Classic HD is an unofficial fan project. Rights to the original game and third-party material remain with their respective owners.
