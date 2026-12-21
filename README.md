@@ -2,7 +2,7 @@
 
 **A visual remaster of the original Rome: Total War Gold for REX.**
 
-What started as a personal project to improve building and unit artwork quickly led me down the rabbit hole of remastering the entire game's interface.
+What started as a personal project to improve building and unit artwork quickly led me down the rabbit hole of remastering the entire game's interface. This mod enhances more than **13.000** elements!!!
 
 Rome Classic HD enhances thousands of visual elements throughout the game, including the main menu, units, buildings, generals, agents, event illustrations, wonder pictures and much more. The aim has always been to preserve the distinctive look and atmosphere of the original game while bringing its visuals closer to modern standards.
 
