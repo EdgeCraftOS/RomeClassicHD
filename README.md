@@ -38,11 +38,20 @@ The battle interface brings the same marble finish to the minimap, unit cards an
 
 The expanded faction unlock list and REX options for conversion and downgrading are intentional additions.
 
+## Playable download
+
+[Open the v1.0 test release](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.0-rc.1) and download **both** ZIPs under Assets.
+
+1. Extract `RomeClassicHD-v1.0-Core.zip` and `RomeClassicHD-v1.0-Art.zip` into the same Rome Total War Gold directory. Merge the folders when prompted.
+2. Check that `REX.exe` sits beside a single `RomeClassicHD` folder containing `data`, `script` and `preferences`.
+3. In Steam, open **Properties → Launch Options** for the entry that launches REX and add `-mod:RomeClassicHD`. If your Steam entry opens RomeTW.exe, add REX.exe as a non-Steam game and use that entry.
+4. Start a new Imperial Campaign. To disable the mod, remove the launch argument.
+
 ## Source and requirements
 
 **[Download the source archive](RomeClassicHD-source.zip)** · [Source notes and credits](#credits)
 
-The archive contains scripts, configuration, campaign data, interface layouts and tests. It excludes the HD art pack, fonts, videos, personal saves and binaries. **The archive alone is not playable.**
+The source archive contains scripts, configuration, campaign data, interface layouts and tests. It excludes the HD art pack, fonts, videos, personal saves and binaries. **The archive alone is not playable.**
 
 The complete mod requires the English Steam edition of **Rome: Total War Gold** and **REX**. With the full build installed, place the `RomeClassicHD` folder beside `REX.exe` and launch REX with `-mod:RomeClassicHD`. Start a new Imperial Campaign to use the campaign settings.
 
