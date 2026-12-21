@@ -1,0 +1,8 @@
+# Preserve game data exactly, including legacy encodings and line endings.
+data/** -text
+script/** -text
+*.tga binary
+*.dds binary
+*.webm binary
+*.png binary
+*.ttf binary

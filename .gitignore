@@ -1,0 +1,11 @@
+/.transfer/
+/.audit/
+/saves/
+/custom/
+/preferences/
+/data/world/maps/base/map.rwm
+/data/world/maps/campaign/imperial_campaign/unlocked.txt
+*.bak
+*.tmp
+*.log
+__pycache__/
