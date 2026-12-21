@@ -52,7 +52,7 @@ The following elements have deliberately been left unchanged:
 
 ## Download and installation
 
-The complete mod requires the English Steam edition of **Rome: Total War Gold** and **REX**.
+The complete mod requires the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)**.
 
 [Download Rome Classic HD — v1.0 Release Candidate](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.0-rc.1)
 
