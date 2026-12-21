@@ -16,7 +16,7 @@ All factions apart from "slave" are unlockable in this mod since those have been
 
 ### Build and Recruit.
 
-You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied across all factions and cultures. 
+You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied across all factions and cultures. Apart from Units and Buildings you may clearly see that all of the buttons have enhanced images.
 
 ![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
 
