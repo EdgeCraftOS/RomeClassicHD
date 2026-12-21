@@ -4,7 +4,7 @@
 
 What started as a personal project to improve building and unit artwork quickly led me down the rabbit hole of remastering the entire game's interface.
 
-Rome Classic HD enhances thousands of visual elements throughout the game, including the main menu, units, buildings, generals, agents, event illustrations and much more. The aim has always been to preserve the distinctive look and atmosphere of the original game while bringing its visuals closer to modern standards.
+Rome Classic HD enhances thousands of visual elements throughout the game, including the main menu, units, buildings, generals, agents, event illustrations, wonder pictures and much more. The aim has always been to preserve the distinctive look and atmosphere of the original game while bringing its visuals closer to modern standards.
 
 The first change you'll notice is the main menu. The opening screen features a new background depicting Roman troops, while entering the submenus reveals an enhanced version of the original animated background.
 
