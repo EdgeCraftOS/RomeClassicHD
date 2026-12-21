@@ -1,0 +1,6 @@
+<sprite_definitions version="7">
+  <page file="re_radar.tga" w="160" h="68">
+    <sprite name="RADAR_DOT_GENERAL" x="2" y="2" w="16" h="16" tw="64" th="64" alpha="1"/>
+    <sprite name="RADAR_DOT" x="70" y="2" w="16" h="16" tw="64" th="64" alpha="1"/>
+  </page>
+</sprite_definitions>

@@ -1,0 +1,299 @@
+<sprite_definitions version="7">
+  <page file="stratpage_01.tga" w="512" h="512">
+    <sprite name="TAB_BUILDINGS_SELECTED" x="284" y="1" w="69" h="31" alpha="1"/>
+    <sprite name="TAB_BUILDINGS" x="284" y="33" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_ARMIES_SELECTED" x="354" y="1" w="69" h="31" alpha="1"/>
+    <sprite name="TAB_ARMIES" x="354" y="33" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_AGENTS_SELECTED" x="424" y="1" w="69" h="31" alpha="1"/>
+    <sprite name="TAB_AGENTS" x="424" y="33" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_AGENTS_DISABLED" x="424" y="59" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_ARMIES_DISABLED" x="354" y="59" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_BUILDINGS_DISABLED" x="284" y="59" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_PASSENGERS_SELECTED" x="284" y="85" w="69" h="31" alpha="1"/>
+    <sprite name="TAB_PASSENGERS" x="284" y="117" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_PASSENGERS_DISABLED" x="284" y="143" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_NAVAL_UNITS_SELECTED" x="354" y="85" w="69" h="31" alpha="1"/>
+    <sprite name="TAB_NAVAL_UNITS" x="354" y="117" w="69" h="25" alpha="1"/>
+    <sprite name="TAB_NAVAL_UNITS_DISABLED" x="354" y="143" w="69" h="25" alpha="1"/>
+  </page>
+  <page file="stratpage_02.tga" w="512" h="512">
+    <sprite name="MARBLE_BG" x="219" y="292" w="126" h="126" alpha="0"/>
+    <sprite name="LOYALTY_ATTR_ICON" x="422" y="76" w="13" h="13" alpha="1"/>
+  </page>
+  <page file="stratpage_03.tga" w="243" h="250">
+  </page>
+  <page file="stratpage_05.tga" w="512" h="512">
+  </page>
+  <page file="re_factions.tga" w="1302" h="558">
+    <sprite name="FACTION_LOGO_EMPIRE_WEST" x="374" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_ALEMANNI" x="2" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_EMPIRE_EAST" x="188" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_FRANKS" x="560" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_HUNS" x="746" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_SARMATIONS" x="932" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_SASSANIDS" x="1118" y="2" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_SAXONS" x="2" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_VANDALS" x="188" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_GOTHS" x="374" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_CELTS" x="560" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_WHITE_HUNS" x="746" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_OSTROGOTHS" x="932" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_ROMANO_BRITISH" x="1118" y="188" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_SLAVS" x="2" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_MOORS" x="188" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_BERBERS" x="374" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_SLAVES" x="560" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_EMPIRE_WEST_REBELS" x="746" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_EMPIRE_EAST_REBELS" x="932" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+    <sprite name="FACTION_LOGO_DACIA_PLACEMENT" x="1118" y="374" w="52" h="52" tw="182" th="182" alpha="1"/>
+  </page>
+  <page file="re_actions.tga" w="696" h="696">
+    <sprite name="BUILD_BUTTON_IMAGE" x="2" y="2" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="TRAIN_BUTTON_IMAGE" x="234" y="2" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="FIELD_CONSTRUCTION_BUTTON_IMAGE" x="466" y="2" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="HIRE_MERCS_BUTTON_IMAGE" x="2" y="234" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="BUILD_BUTTON_IMAGE_DISABLED" x="234" y="234" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="TRAIN_BUTTON_IMAGE_DISABLED" x="466" y="234" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="FIELD_CONSTRUCTION_BUTTON_IMAGE_DISABLED" x="2" y="466" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="HIRE_MERCS_BUTTON_IMAGE_DISABLED" x="234" y="466" w="76" h="76" tw="228" th="228" alpha="1"/>
+    <sprite name="END_TURN_BUTTON_IMAGE" x="466" y="466" w="52" h="53" tw="156" th="159" alpha="1"/>
+  </page>
+  <page file="re_panel.tga" w="1128" h="864">
+    <sprite name="STRAT_HUD_RIGHT" x="6" y="2" w="280" h="181" tw="1120" th="724" alpha="1"/>
+    <sprite name="PREV_BUTTON" x="478" y="730" w="17" h="31" tw="68" th="124" alpha="1"/>
+    <sprite name="NEXT_BUTTON" x="550" y="730" w="17" h="31" tw="68" th="124" alpha="1"/>
+    <sprite name="SEASON_ICON_SUMMER" x="138" y="730" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SEASON_ICON_WINTER" x="2" y="730" w="33" h="32" tw="132" th="128" alpha="1"/>
+    <sprite name="SEASON_ICON_SPRING" x="350" y="730" w="17" h="22" tw="68" th="88" alpha="1"/>
+    <sprite name="SEASON_ICON_AUTUMN" x="422" y="730" w="13" h="19" tw="52" th="76" alpha="1"/>
+    <sprite name="CONSTRUCTION_COST_ICON" x="270" y="730" w="19" h="20" tw="76" th="80" alpha="1"/>
+  </page>
+  <page file="re_marble.tga" w="1852" h="1320">
+    <sprite name="STRAT_HUD_LEFT" x="2" y="2" w="280" h="181" tw="1120" th="724" alpha="1"/>
+    <sprite name="STRAT_HUD_MIDDLE" x="2" y="730" w="464" h="147" tw="1848" th="588" alpha="1"/>
+    <sprite name="RADAR_BUTTON_MINUS" x="1418" y="2" w="21" h="21" tw="84" th="84" alpha="1"/>
+    <sprite name="RADAR_BUTTON_PLUS" x="1418" y="106" w="21" h="21" tw="84" th="84" alpha="1"/>
+    <sprite name="HUD_COLUMN_OVERLAY" x="1510" y="2" w="11" h="14" tw="44" th="56" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_LEFT_SELECTED" x="1130" y="2" w="20" h="25" tw="80" th="100" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_MID_SELECTED" x="1214" y="2" w="29" h="25" tw="116" th="100" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_RIGHT_SELECTED" x="1334" y="2" w="20" h="25" tw="80" th="100" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_LEFT" x="1130" y="106" w="20" h="25" tw="80" th="100" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_MID" x="1214" y="106" w="29" h="25" tw="116" th="100" alpha="1"/>
+    <sprite name="HUD_TEXT_TAB_RIGHT" x="1334" y="106" w="20" h="25" tw="80" th="100" alpha="1"/>
+  </page>
+  <page file="re_city.tga" w="544" h="544">
+    <sprite name="DESTROY_BUILDING_BUTTON_IMAGE" x="2" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="DESTROY_BUILDING_BUTTON_IMAGE_DISABLED" x="138" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SIDEGRADE_BUILDING_BUTTON_IMAGE" x="274" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SIDEGRADE_BUILDING_BUTTON_IMAGE_DISABLED" x="410" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DOWNGRADE_BUILDING_BUTTON_IMAGE" x="2" y="138" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DOWNGRADE_BUILDING_BUTTON_IMAGE_DISABLED" x="138" y="138" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="BUILDING_BROWSER_BUTTON_IMAGE" x="274" y="138" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SHOW_ADVICE_BUTTON_IMAGE" x="410" y="138" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SHOW_ADVICE_BUTTON_IMAGE_DISABLED" x="2" y="274" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SETTLEMENT_STATS_BUTTON_IMAGE" x="138" y="274" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SETTLEMENT_STATS_BUTTON_IMAGE_DISABLED" x="274" y="274" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="WHITE_BG_TICK_BUTTON_IMAGE" x="410" y="274" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="WHITE_BG_TICK_BUTTON_IMAGE_DISABLED" x="2" y="410" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="WHITE_BG_X_BUTTON_IMAGE" x="138" y="410" w="32" h="32" tw="128" th="128" alpha="1"/>
+  </page>
+  <page file="re_details.tga" w="528" h="264">
+    <sprite name="INFO_SCROLL_BUTTON_IMAGE" x="2" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="INFO_SCROLL_BUTTON_IMAGE_DISABLED" x="2" y="134" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SET_CAPITAL_BUTTON_IMAGE" x="134" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SET_CAPITAL_BUTTON_IMAGE_DISABLED" x="134" y="134" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="TRADE_BUTTON_IMAGE" x="266" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="TRADE_BUTTON_IMAGE_DISABLED" x="266" y="134" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="LBC_BUTTON_IMAGE" x="398" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="LBC_BUTTON_IMAGE_DISABLED" x="398" y="134" w="32" h="32" tw="128" th="128" alpha="1"/>
+  </page>
+  <page file="re_stats.tga" w="600" h="500">
+    <sprite name="SETTLEMENT_LOYALTY_ICON" x="4" y="4" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_GROWTH_ICON" x="104" y="4" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_IS_TRAINING_ICON" x="204" y="4" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_IS_BUILDING_ICON" x="304" y="4" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_ICON_FOOD" x="404" y="4" w="19" h="23" tw="76" th="92" alpha="1"/>
+    <sprite name="SETTLEMENT_STAT_DECREASE" x="504" y="4" w="13" h="13" tw="52" th="52" alpha="1"/>
+    <sprite name="SETTLEMENT_STAT_INCREASE" x="4" y="104" w="13" h="13" tw="52" th="52" alpha="1"/>
+    <sprite name="SETTLEMENT_ICON_POPULATION" x="104" y="104" w="19" h="23" tw="76" th="92" alpha="1"/>
+    <sprite name="SETTLEMENT_ICON_LOYALTY" x="204" y="104" w="19" h="23" tw="76" th="92" alpha="1"/>
+    <sprite name="SETTLEMENT_ICON_HEALTH" x="304" y="104" w="19" h="23" tw="76" th="92" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_SIEGE" x="404" y="104" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_FAMINE" x="504" y="104" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_DISEASE" x="4" y="204" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="STATUS_IS_PLAGUED" x="104" y="204" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="STATUS_CIVIL_UNREST" x="204" y="204" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="STATUS_ON_FIRE" x="304" y="204" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="STATUS_HOLDING_GAMES" x="404" y="204" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="STATUS_UNDER_SIEGE" x="504" y="204" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="STATUS_STARVING" x="4" y="304" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_RIOTING" x="104" y="304" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_HOLDING_GAMES" x="204" y="304" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_NOT_RIOTING" x="304" y="304" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_NOT_UNDER_SIEGE" x="404" y="304" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_NOT_HOLDING_GAMES" x="504" y="304" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_NOT_FAMINE" x="4" y="404" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_STATUS_ICON_NOT_DISEASE" x="104" y="404" w="22" h="22" tw="88" th="88" alpha="1"/>
+    <sprite name="SETTLEMENT_GROWTH_ICON_NEGATIVE" x="204" y="404" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_GROWTH_ICON_STABLE" x="304" y="404" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="SETTLEMENT_AUTOMANAGED_ICON" x="404" y="404" w="17" h="17" tw="68" th="68" alpha="1"/>
+  </page>
+  <page file="re_tabs.tga" w="96" h="128">
+    <sprite name="TEXT_TAB_END_LEFT" x="2" y="2" w="8" h="31" tw="32" th="124" alpha="1"/>
+    <sprite name="TEXT_TAB_CENTER" x="38" y="2" w="1" h="31" tw="4" th="124" alpha="1"/>
+    <sprite name="TEXT_TAB_END_RIGHT" x="46" y="2" w="8" h="31" tw="32" th="124" alpha="1"/>
+  </page>
+  <page file="re_governor.tga" w="168" h="56">
+    <sprite name="COMMAND_ATTR_ICON" x="2" y="2" w="13" h="13" tw="52" th="52" alpha="1"/>
+    <sprite name="MANAGEMENT_ATTR_ICON" x="58" y="2" w="13" h="13" tw="52" th="52" alpha="1"/>
+    <sprite name="INFLUENCE_ATTR_ICON" x="114" y="2" w="13" h="13" tw="52" th="52" alpha="1"/>
+  </page>
+  <page file="re_council.tga" w="868" h="264">
+    <sprite name="JOURNAL_BUTTON_IMAGE" x="2" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="JOURNAL_BUTTON_IMAGE_DISABLED" x="2" y="134" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="FACTION_STATS_BUTTON_IMAGE" x="134" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="FACTION_STATS_BUTTON_IMAGE_DISABLED" x="134" y="134" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="FAMILY_TREE_BUTTON_IMAGE" x="266" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="FAMILY_TREE_BUTTON_IMAGE_DISABLED" x="266" y="134" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SENATE_OFFICES_BUTTON_IMAGE" x="398" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SENATE_OFFICES_BUTTON_IMAGE_DISABLED" x="398" y="134" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SET_FACTION_HEIR_BUTTON_IMAGE" x="530" y="2" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SET_FACTION_HEIR_BUTTON_IMAGE_DISABLED" x="530" y="134" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="EVENTS_LOG_BUTTON_IMAGE" x="662" y="2" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="EVENTS_LOG_BUTTON_IMAGE_DISABLED" x="662" y="134" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="FACTION_HEIR_MINI_ICON" x="794" y="2" w="18" h="18" tw="72" th="72" alpha="1"/>
+  </page>
+  <page file="re_forts.tga" w="344" h="196">
+    <sprite name="WATCHTOWER_CONSTRUCTION_ICON" x="2" y="2" w="42" h="48" tw="168" th="192" alpha="1"/>
+    <sprite name="FORT_CONSTRUCTION_ICON" x="174" y="2" w="42" h="48" tw="168" th="192" alpha="1"/>
+  </page>
+  <page file="re_strat3_controls.tga" w="768" h="728">
+    <sprite name="MERGE_RIGHT_ARROW" x="3" y="3" w="52" h="52" tw="208" th="208" alpha="1"/>
+    <sprite name="MERGE_LEFT_ARROW" x="217" y="3" w="52" h="52" tw="208" th="208" alpha="1"/>
+    <sprite name="MERGE_ARROW" x="431" y="3" w="52" h="52" tw="208" th="208" alpha="1"/>
+    <sprite name="SINGLE_RALLY_POINT_ICON" x="645" y="3" w="13" h="39" tw="52" th="156" alpha="1"/>
+    <sprite name="PURCHASE_MERCS_BUTTON_IMAGE_DISABLED" x="3" y="217" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="PURCHASE_MERCS_BUTTON_IMAGE" x="137" y="217" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="DISBAND_UNIT_BUTTON_IMAGE_DISABLED" x="271" y="217" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="DISBAND_UNIT_BUTTON_IMAGE" x="405" y="217" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="RETRAIN_UNIT_BUTTON_IMAGE_DISABLED" x="539" y="217" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="RETRAIN_UNIT_BUTTON_IMAGE" x="3" y="351" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="REMOVE_RALLY_POINTS_BUTTON_IMAGE_DISABLED" x="137" y="351" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="REMOVE_RALLY_POINTS_BUTTON_IMAGE" x="271" y="351" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SHOW_RALLY_POINTS_BUTTON_IMAGE_DISABLED" x="405" y="351" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SHOW_RALLY_POINTS_BUTTON_IMAGE" x="539" y="351" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="MULTIPLE_RALLY_POINTS_ICON" x="3" y="485" w="31" h="30" tw="124" th="120" alpha="1"/>
+    <sprite name="REPAIR_BUILDINGS_BUTTON_IMAGE" x="133" y="485" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="NEW_CONSTRUCTIONS_BUTTON_IMAGE_DISABLED" x="251" y="485" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="NEW_CONSTRUCTIONS_BUTTON_IMAGE" x="369" y="485" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="GENERALS_BODYGAURD_BUTTON_IMAGE_DISABLED" x="487" y="485" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="GENERALS_BODYGAURD_BUTTON_IMAGE" x="605" y="485" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="REPAIR_BUILDING_BUTTON_IMAGE_DISABLED" x="3" y="611" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="CONSTRUCTION_TIME_ICON" x="121" y="611" w="10" h="17" tw="40" th="68" alpha="1"/>
+    <sprite name="SUBTERFUGE_ATTR_ICON" x="167" y="611" w="13" h="13" tw="52" th="52" alpha="1"/>
+  </page>
+  <page file="re_diplomacy.tga" w="1024" h="1620">
+    <sprite name="RADAR_VERTICAL_SIDE" x="2" y="2" w="3" h="130" tw="12" th="520" alpha="1"/>
+    <sprite name="BUTTON_OUTER_RING_LRG" x="18" y="2" w="86" h="86" tw="344" th="344" alpha="1"/>
+    <sprite name="CIRCLE_OVERLAY" x="366" y="2" w="76" h="76" tw="304" th="304" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_RIGHT" x="674" y="2" w="8" h="75" tw="32" th="300" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_LEFT" x="710" y="2" w="8" h="75" tw="32" th="300" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_MID" x="746" y="2" w="7" h="75" tw="28" th="300" alpha="1"/>
+    <sprite name="FRAME_BORDER_L" x="778" y="2" w="9" h="62" tw="36" th="248" alpha="1"/>
+    <sprite name="FRAME_BORDER_R" x="818" y="2" w="8" h="62" tw="32" th="248" alpha="1"/>
+    <sprite name="BUTTON_OUTER_RING_MED" x="2" y="526" w="60" h="60" tw="240" th="240" alpha="1"/>
+    <sprite name="PRE_BATTLE_SWORDS" x="246" y="526" w="39" h="46" tw="156" th="184" alpha="1"/>
+    <sprite name="SMEDIUM_BUTTON_OUTER_RING_DISABLED" x="406" y="526" w="40" h="41" tw="160" th="164" alpha="1"/>
+    <sprite name="SMEDIUM_BUTTON_OUTER_RING" x="570" y="526" w="40" h="41" tw="160" th="164" alpha="1"/>
+    <sprite name="HORIZONTAL_SCROLL_MIDDLE" x="2" y="770" w="201" h="35" tw="804" th="140" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_OFFER_DISABLED" x="810" y="770" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_OFFER" x="2" y="914" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_INFORM_DISABLED" x="142" y="914" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_INFORM" x="282" y="914" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_GIFT_DISABLED" x="422" y="914" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_GIFT" x="562" y="914" w="34" h="34" tw="136" th="136" alpha="1"/>
+    <sprite name="DIPLOMACY_TAB_RIGHT" x="702" y="914" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="DIPLOMACY_TAB_LEFT" x="834" y="914" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="BUTTON_OUTER_RING_SMALL" x="2" y="1054" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="QUESTION_MARK_BIG" x="134" y="1054" w="21" h="29" tw="84" th="116" alpha="1"/>
+    <sprite name="SIEGE_MAINTAIN_BUTTON_IMAGE" x="222" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SIEGE_BREAK_BUTTON_IMAGE" x="338" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SIEGE_ASSUALT_BUTTON_IMAGE_DISABLED" x="454" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="SIEGE_ASSAULT_BUTTON_IMAGE" x="570" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_WITHDRAW_DISABLED" x="686" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_WITHDRAW" x="802" y="1054" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_NIGHT_ATTACK_DISABLED" x="2" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_NIGHT_ATTACK" x="118" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_FIGHT_DISABLED" x="234" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_FIGHT" x="350" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_AUTORESOLVE_DISABLED" x="466" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PRE_BATTLE_AUTORESOLVE" x="582" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_IMAGE_DISABLED" x="698" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_IMAGE" x="814" y="1186" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_DECLINE" x="2" y="1302" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_COUNTER_DISABLED" x="118" y="1302" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_COUNTER" x="234" y="1302" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="DIPLOMACY_BUTTON_ACCEPT" x="350" y="1302" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="HORIZONTAL_SCROLL_EDGE" x="2" y="1418" w="201" h="27" tw="804" th="108" alpha="1"/>
+    <sprite name="AI_ASSISTANCE_ICON" x="810" y="1418" w="23" h="20" tw="92" th="80" alpha="1"/>
+    <sprite name="QUESTION_MARK_SMALL" x="906" y="1418" w="21" h="19" tw="84" th="76" alpha="1"/>
+    <sprite name="FRAME_BORDER_BOTTOM" x="2" y="1530" w="62" h="17" tw="248" th="68" alpha="1"/>
+    <sprite name="STATUS_STAR" x="254" y="1530" w="17" h="17" tw="68" th="68" alpha="1"/>
+    <sprite name="FRAME_BORDER_BL" x="326" y="1530" w="9" h="15" tw="36" th="60" alpha="1"/>
+    <sprite name="FRAME_BORDER_BR" x="366" y="1530" w="8" h="15" tw="32" th="60" alpha="1"/>
+    <sprite name="WEAPON_UPGRADE" x="402" y="1530" w="12" h="12" tw="48" th="48" alpha="1"/>
+    <sprite name="DEFENCE_UPGRADE" x="454" y="1530" w="12" h="12" tw="48" th="48" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_TAG" x="506" y="1530" w="47" h="9" tw="188" th="36" alpha="1"/>
+    <sprite name="FRAME_BORDER_TOP" x="698" y="1530" w="62" h="8" tw="248" th="32" alpha="1"/>
+    <sprite name="FRAME_BORDER_TL" x="950" y="1530" w="9" h="8" tw="36" th="32" alpha="1"/>
+    <sprite name="FRAME_BORDER_TR" x="990" y="1530" w="8" h="8" tw="32" th="32" alpha="1"/>
+    <sprite name="TEXT_TAB_SHADOW" x="2" y="1602" w="1" h="4" tw="4" th="16" alpha="1"/>
+    <sprite name="RADAR_HORIZONTAL_SIDE" x="10" y="1602" w="166" h="3" tw="664" th="12" alpha="1"/>
+    <sprite name="RADAR_CORNER_PIECE" x="678" y="1602" w="3" h="3" tw="12" th="12" alpha="1"/>
+  </page>
+  <page file="re_campaign_strat3.tga" w="1024" h="616">
+    <sprite name="NEW_AP_BAR_BG" x="4" y="4" w="13" h="53" tw="52" th="212" alpha="1"/>
+    <sprite name="NEW_AP_BAR" x="64" y="4" w="13" h="53" tw="52" th="212" alpha="1"/>
+    <sprite name="FAMILY_TREE_LEAF_FRAME" x="124" y="4" w="37" h="50" tw="148" th="200" alpha="1"/>
+    <sprite name="GAMES_CONSTRUCTION_ICON" x="280" y="4" w="42" h="48" tw="168" th="192" alpha="1"/>
+    <sprite name="CHILD_FEMALE" x="456" y="4" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="CHILD_MALE" x="588" y="4" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="WIFE" x="720" y="4" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="WIFE_DEAD" x="852" y="4" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="CHILD_FEMALE_DEAD" x="4" y="224" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="CHILD_MALE_DEAD" x="136" y="224" w="31" h="41" tw="124" th="164" alpha="1"/>
+    <sprite name="TECH_TREE_ARROW" x="268" y="224" w="13" h="38" tw="52" th="152" alpha="1"/>
+    <sprite name="ASSASSINATE_BUTTON_IMAGE" x="328" y="224" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="ASSASSINATE_BUTTON_IMAGE_DISABLED" x="464" y="224" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SABOTAGE_BUTTON_IMAGE" x="600" y="224" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="SABOTAGE_BUTTON_IMAGE_DISABLED" x="736" y="224" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="VIEW_NEW_RECRUITS_BUTTON_IMAGE" x="872" y="224" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="VIEW_NEW_RECRUITS_BUTTON_IMAGE_DISABLED" x="4" y="396" w="32" h="32" tw="128" th="128" alpha="1"/>
+    <sprite name="OPTIONS_BUTTON_IMAGE" x="140" y="396" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="INCOME_BUTTON_IMAGE" x="260" y="396" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="INCOME_BUTTON_IMAGE_DISABLED" x="380" y="396" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="OPTIONS_BUTTON_IMAGE_DISABLED" x="500" y="396" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="PUPPY_LOVE" x="620" y="396" w="28" h="28" tw="112" th="112" alpha="1"/>
+    <sprite name="TECH_TREE_DOWN_ARROW" x="740" y="396" w="17" h="23" tw="68" th="92" alpha="1"/>
+    <sprite name="TECH_TREE_DEPENDENCY_ICON" x="816" y="396" w="40" h="21" tw="160" th="84" alpha="1"/>
+    <sprite name="RESOURCE_ICON_GOLD" x="4" y="532" w="18" h="20" tw="72" th="80" alpha="1"/>
+    <sprite name="RESOURCE_ICON_SILVER" x="84" y="532" w="18" h="20" tw="72" th="80" alpha="1"/>
+    <sprite name="RESOURCE_ICON_IRON" x="164" y="532" w="18" h="20" tw="72" th="80" alpha="1"/>
+    <sprite name="RESOURCE_ICON_WOOD" x="244" y="532" w="18" h="20" tw="72" th="80" alpha="1"/>
+    <sprite name="RESOURCE_ICON_ANIMAL" x="324" y="532" w="18" h="20" tw="72" th="80" alpha="1"/>
+    <sprite name="FACTION_HEIR_RING" x="404" y="532" w="18" h="18" tw="72" th="72" alpha="1"/>
+    <sprite name="TREE_BAR_V1" x="484" y="532" w="2" h="15" tw="8" th="60" alpha="1"/>
+    <sprite name="TREE_BAR_V_ADOPTED" x="500" y="532" w="2" h="15" tw="8" th="60" alpha="1"/>
+    <sprite name="ANCILLARY_CHARACTER_DRAG_HANDLE" x="516" y="532" w="13" h="13" tw="52" th="52" alpha="1"/>
+    <sprite name="TREE_BAR_H1" x="576" y="532" w="16" h="2" tw="64" th="8" alpha="1"/>
+    <sprite name="TREE_BAR_H_ADOPTED" x="648" y="532" w="16" h="2" tw="64" th="8" alpha="1"/>
+    <sprite name="TREE_BAR_R_END" x="720" y="532" w="2" h="2" tw="8" th="8" alpha="1"/>
+    <sprite name="TREE_BAR_L_END" x="736" y="532" w="2" h="2" tw="8" th="8" alpha="1"/>
+  </page>
+  <page file="re_campaign_details.tga" w="752" h="488">
+    <sprite name="GATES_OPEN_ICON" x="4" y="4" w="78" h="62" tw="312" th="248" alpha="1"/>
+    <sprite name="BLANK_BUTTON_IMAGE" x="324" y="4" w="76" h="76" tw="304" th="304" alpha="1"/>
+    <sprite name="MOVEMENT_BAR_FRAME" x="4" y="316" w="186" h="22" tw="744" th="88" alpha="1"/>
+    <sprite name="MOVEMENT_BAR_FILL" x="4" y="412" w="178" h="16" tw="712" th="64" alpha="1"/>
+  </page>
+</sprite_definitions>
