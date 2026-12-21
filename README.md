@@ -10,13 +10,13 @@ What started as a personal project to remaster buildings and units, quickly thre
 
 ### Choose a faction
 
-The Imperial Campaign opens in 270 BC. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview, a leader portrait and a short description.
+All factions apart from "slave" are unlockable in this mod since those have been subject of great improvement as well. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview, a leader portrait and a short description.
 
 ![The House of Julii selected on the Imperial Campaign map alongside 20 faction emblems](screenshots/imperial-campaign.png)
 
 ### Build and Recruit.
 
-You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied accross all factions and cultures. 
+You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied across all factions and cultures. 
 
 ![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
 
