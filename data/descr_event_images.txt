@@ -1975,7 +1975,7 @@ mission_spy_fail
 	{
 		title	center verdana black
 		string	center verdana_med black
-		image	center senate_mission_demand_suicide
+		image	center re_spy_escape
 		spacer	8
 		bodystring	left verdana_sml khaki left
 	}
@@ -1999,7 +1999,7 @@ mission_assassinate_fail
 	{
 		title	center verdana black
 		string	center verdana_med black
-		image	center  senate_mission_demand_suicide
+		image	center  re_assassinate_escape
 		spacer	8
 		bodystring	left verdana_sml khaki left
 	}
@@ -2025,7 +2025,7 @@ mission_sabotage_fail
 	{
 		title	center verdana black
 		string	center verdana_med black
-		image	center  senate_mission_demand_suicide
+		image	center  re_sabotage_escape
 		spacer	8
 		string	center verdana_sml black
 		spacer	8
