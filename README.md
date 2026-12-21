@@ -2,7 +2,7 @@
 
 **A visual remaster of the original Rome: Total War Gold for REX.**
 
-What started as a personal project to remaster buildings and units, quickly threw me inside the Complete Remaster interface rabbithole. Rome Classic HD updates the textures of thousands of elements including the Main Menu, Units, Buildings, Generals & Agent, Events with all their images and many more. 
+What started as a personal project to remaster buildings and units, quickly threw me inside the Complete Remaster interface rabbithole. Rome Classic HD updates the textures of thousands of elements including the Main Menu, Units, Buildings, Generals & Agent, Events with all their images and many more. The first change is observed in the main menu. During the first screen there is an image background depicting Roman troops. Upon entering the second layer of options (Single Player) the original but enhanced video background can be seen. 
 
 ![The red and gold main menu with Roman standards and laurel highlights](screenshots/main-menu.png)
 
