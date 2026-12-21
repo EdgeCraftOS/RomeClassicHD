@@ -2,7 +2,11 @@
 
 **A visual remaster of the original Rome: Total War Gold for REX.**
 
-What started as a personal project to remaster buildings and units, quickly threw me inside the Complete Remaster interface rabbithole. Rome Classic HD updates the textures of thousands of elements including the Main Menu, Units, Buildings, Generals & Agent, Events with all their images and many more. The first change is observed in the main menu. During the first screen there is an image background depicting Roman troops. Upon entering the second layer of options (Single Player) the original but enhanced video background can be seen. 
+What started as a personal project to improve building and unit artwork quickly led me down the rabbit hole of remastering the entire game's interface.
+
+Rome Classic HD enhances thousands of visual elements throughout the game, including the main menu, units, buildings, generals, agents, event illustrations and much more. The aim has always been to preserve the distinctive look and atmosphere of the original game while bringing its visuals closer to modern standards.
+
+The first change you'll notice is the main menu. The opening screen features a new background depicting Roman troops, while entering the submenus reveals an enhanced version of the original animated background.
 
 ![The red and gold main menu with Roman standards and laurel highlights](screenshots/main-menu.png)
 
@@ -10,45 +14,65 @@ What started as a personal project to remaster buildings and units, quickly thre
 
 ### Choose a faction
 
-All factions apart from "slave" are unlockable in this mod since those have been subject of great improvement as well. Start with the Julii, Brutii or Scipii and unlock 17 more factions through play, including the Senate. Each faction has a starting territory preview, a leader portrait and a short description.
+Every faction except the Rebels (slave) is unlockable, as each has received considerable visual attention throughout the development of this mod.
+
+Begin your campaign as the Julii, Brutii or Scipii and unlock 17 additional factions through gameplay, including the Roman Senate. Each faction features an enhanced starting territory map, a portrait of its leader and a brief historical description.
 
 ![The House of Julii selected on the Imperial Campaign map alongside 20 faction emblems](screenshots/imperial-campaign.png)
 
-### Build and Recruit.
+### Build and recruit
 
-You can immediately observe the enhancements of units and buildings by choosing a city. These enhancements are applied across all factions and cultures. Apart from Units and Buildings you may clearly see that all of the buttons have enhanced images.
+Selecting a settlement is perhaps the easiest way to appreciate the extent of the remaster. Building icons, construction illustrations, unit cards and interface buttons have all been enhanced across every faction and culture.
+
+Particular attention has been given to preserving the character of the original artwork, from the architecture of individual buildings to the equipment and colours of each faction's soldiers.
 
 ![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
 
-The recruitment cards use the same poses and equipment as the larger unit illustrations. The Town Watch keeps its red tunic, tall shield and spear in both views.
+Unit recruitment cards have also been remastered alongside their larger information illustrations, maintaining consistency between the two. The Town Watch, for example, retains its familiar red tunic, tall shield and spear in both views.
 
 ![Town Watch statistics and the Julii recruitment roster](screenshots/recruitment.png)
 
 ### Take command
 
-The battle interface brings the same marble finish to the minimap, unit cards and command buttons. REX provides the enhanced terrain and water settings.
+The visual improvements extend to the battlefield, where the familiar marble interface has been given a more detailed finish. The minimap, unit cards, command buttons and various battle indicators have all received similar treatment.
+
+Terrain and water enhancements are provided by REX.
 
 ![Julii cavalry and infantry approaching a coastal settlement with the battle interface visible](screenshots/battle.png)
 
 ## What stays classic
 
-- Faction starting videos
-- Gameplay Mechanics
-- Tertain map and textures (which are handled by REX and i would rather not touch those since they were enhanced in the latest patch)
+Rome Classic HD is primarily a visual remaster. I wanted to revisit the game many of us grew up playing while keeping its original identity and gameplay intact.
 
+The following elements have deliberately been left unchanged:
 
-## Playable download
+- **Faction introduction videos** — the original campaign cinematics remain intact.
+- **Gameplay mechanics** — recruitment times, unit statistics, building requirements and the game's economic balance remain unchanged.
+- **Terrain and map textures** — these are left to REX, which has already made considerable improvements in this area.
 
-[Open the v1.0 test release](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.0-rc.1) and download **both** ZIPs under Assets.
+## Download and installation
 
-1. Extract `RomeClassicHD-v1.0-Core.zip` and `RomeClassicHD-v1.0-Art.zip` into the same Rome Total War Gold directory. Merge the folders when prompted.
-2. Check that `REX.exe` sits beside a single `RomeClassicHD` folder containing `data`, `script` and `preferences`.
-3. In Steam, open **Properties → Launch Options** for the entry that launches REX and add `-mod:RomeClassicHD`. If your Steam entry opens RomeTW.exe, add REX.exe as a non-Steam game and use that entry.
-4. Start a new Imperial Campaign. To disable the mod, remove the launch argument.
+The complete mod requires the English Steam edition of **Rome: Total War Gold** and **REX**.
 
+[Download Rome Classic HD — v1.0 Release Candidate](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.0-rc.1)
 
-The complete mod requires the English Steam edition of **Rome: Total War Gold** and **REX**. With the full build installed, place the `RomeClassicHD` folder beside `REX.exe` and launch REX with `-mod:RomeClassicHD`. Start a new Imperial Campaign to use the campaign settings.
+Download **both ZIP files** listed under Assets:
+
+- `RomeClassicHD-v1.0-Core.zip`
+- `RomeClassicHD-v1.0-Art.zip`
+
+### Installation
+
+1. Extract both ZIP files into your Rome Total War Gold installation directory. Merge the folders when prompted.
+2. Ensure that `REX.exe` sits alongside a single `RomeClassicHD` folder containing `data`, `script` and `preferences`.
+3. In Steam, open **Properties → Launch Options** for the entry that launches REX and add `-mod:RomeClassicHD`.
+4. If your Steam entry launches `RomeTW.exe` instead, add `REX.exe` as a non-Steam game and use that entry.
+5. Launch the game and start a new Imperial Campaign.
+
+To disable the mod, simply remove `-mod:RomeClassicHD` from your launch options.
 
 ## Credits
 
-Rome Classic HD is an unofficial fan project. Rights to the original game and third-party material remain with their respective owners.
+Rome Classic HD is an unofficial fan-made project born out of a long-standing appreciation for the original Rome: Total War.
+
+All rights to the original game and any third-party material remain with their respective owners.
