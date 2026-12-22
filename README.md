@@ -73,6 +73,16 @@ If upgrading, back up your saves and move the previous RomeClassicHD folder asid
 
 To disable the mod, simply remove `-mod:RomeClassicHD` from your launch options.
 
+## Support the Project
+
+Rome Classic HD is a passion project and will always remain free.
+
+If you enjoy the mod and would like to support its continued
+development, you can buy me a coffee. Every contribution is
+entirely optional and greatly appreciated!
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/EdgeCraftOS)
+
 ## Credits
 
 AI-assisted artwork: The remastered artwork was created with the assistance of OpenAI’s GPT-6.3 Astra, using the original Rome: Total War visuals as references. All images were carefully reviewed, refined and integrated to preserve the original game's distinctive artistic style and atmosphere.
