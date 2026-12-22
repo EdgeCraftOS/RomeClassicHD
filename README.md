@@ -89,4 +89,4 @@ AI-assisted artwork: The remastered artwork was created with the assistance of O
 
 Rome Classic HD is an unofficial fan-made project born out of a long-standing appreciation for the original Rome: Total War.
 
-All rights to the original game and any third-party material remain with their respective owners.
+All rights to the original game remain with their respective owners.
