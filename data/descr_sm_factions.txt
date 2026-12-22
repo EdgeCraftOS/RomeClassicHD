@@ -9,7 +9,7 @@ standard_index				0
 logo_index					FACTION_LOGO_ALEMANNI
 small_logo_index			SMALL_FACTION_LOGO_SARMATIONS
 triumph_value				5
-intro_movie					fmv/intros/re_julii.webm
+intro_movie					fmv/intros/julii_intro_final.wmv
 victory_movie				fmv/victory/julii_outro_320x240.wmv
 defeat_movie				fmv/lose/julii_eliminated.wmv
 death_movie					fmv/death/death_julii_grass_320x240.wmv
@@ -29,7 +29,7 @@ standard_index				1
 logo_index					FACTION_LOGO_EMPIRE_EAST
 small_logo_index			SMALL_FACTION_LOGO_SASSANIDS
 triumph_value				5
-intro_movie					fmv/intros/re_brutii.webm
+intro_movie					fmv/intros/brutii_intro_FINAL.wmv
 victory_movie				fmv/victory/brutii_outro_320x240.wmv
 defeat_movie				fmv/lose/brutii_eliminated.wmv
 death_movie					fmv/death/death_brutii_grass_320x240.wmv
@@ -49,7 +49,7 @@ standard_index				2
 logo_index					FACTION_LOGO_EMPIRE_WEST
 small_logo_index			SMALL_FACTION_LOGO_FRANKS
 triumph_value				5
-intro_movie					fmv/intros/re_scipii.webm
+intro_movie					fmv/intros/scipii_intro_final.wmv
 victory_movie				fmv/victory/scipii_outro_320x240.wmv
 defeat_movie				fmv/lose/scipii_eliminated.wmv
 death_movie					fmv/death/death_scipii_grass_320x240.wmv

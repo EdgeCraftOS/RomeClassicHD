@@ -10,8 +10,11 @@ return function(_ctl) {
   let pictures = {}
   local previous = ""
   local warned = false
+  local pendingArt = null
+  local framesRemaining = 0
 
   function status(reason, props = null) {
+    if (props == null) pendingArt = null
     if (previous != reason) {
       previous = reason
       println($"RomeClassicHD summary: {reason}")
@@ -95,6 +98,15 @@ return function(_ctl) {
       let key = finance ? (culture == "roman" ? "finance_roman" : "finance") : councilKey
       if (!(key in pictures))
         pictures[key] <- Picture($"ui_hd/romeclassichd/summary/{key}.png")
+      // Allow two native scroll updates before revealing the new HD image.
+      if (pendingArt != key) {
+        pendingArt = key
+        framesRemaining = 2
+      }
+      if (framesRemaining > 0) {
+        framesRemaining -= 1
+        return hidden
+      }
       return status($"requested {key} px={x},{y},{w},{h} body={index}/{body.childCount}", {
         image = pictures[key], opacity = 1.0, pos = [x, y], size = [w, h]
       })
