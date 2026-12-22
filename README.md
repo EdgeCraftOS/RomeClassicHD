@@ -75,6 +75,8 @@ To disable the mod, simply remove `-mod:RomeClassicHD` from your launch options.
 
 ## Credits
 
+AI-assisted artwork: The remastered artwork was created with the assistance of OpenAI’s GPT-6.3 Astra, using the original Rome: Total War visuals as references. All images were carefully reviewed, refined and integrated to preserve the original game's distinctive artistic style and atmosphere.
+
 Rome Classic HD is an unofficial fan-made project born out of a long-standing appreciation for the original Rome: Total War.
 
 All rights to the original game and any third-party material remain with their respective owners.
