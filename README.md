@@ -26,11 +26,11 @@ Selecting a settlement is perhaps the easiest way to appreciate the extent of th
 
 Particular attention has been given to preserving the character of the original artwork, from the architecture of individual buildings to the equipment and colours of each faction's soldiers.
 
-![Shrine of Jupiter illustration and the construction panel in Arretium](screenshots/construction.png)
+![Settlement details and construction options in Arretium](screenshots/construction.png)
 
 Unit recruitment cards have also been remastered alongside their larger information illustrations, maintaining consistency between the two. The Town Watch, for example, retains its familiar red tunic, tall shield and spear in both views.
 
-![Town Watch statistics and the Julii recruitment roster](screenshots/recruitment.png)
+![Julii recruitment cards in Arretium beside the campaign map](screenshots/recruitment.png)
 
 ### Take command
 
@@ -54,14 +54,16 @@ The following elements have deliberately been left unchanged:
 
 The complete mod requires the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)**.
 
-[Download Rome Classic HD — v1.0](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.0)
+[Download Rome Classic HD — v1.1](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.1)
 
 Download **both ZIP files** listed under Assets:
 
-- `RomeClassicHD-v1.0-Core.zip`
-- `RomeClassicHD-v1.0-Art.zip`
+- `RomeClassicHD-v1.1-Core.zip`
+- `RomeClassicHD-v1.1-Art.zip`
 
 ### Installation
+
+If upgrading, back up your saves and move the previous RomeClassicHD folder aside first.
 
 1. Extract both ZIP files into your Rome Total War Gold installation directory. Merge the folders when prompted.
 2. Ensure that `REX.exe` sits alongside a single `RomeClassicHD` folder containing `data`, `script` and `preferences`.
