@@ -90,3 +90,9 @@ AI-assisted artwork: The remastered artwork was created with the assistance of O
 Rome Classic HD is an unofficial fan-made project born out of a long-standing appreciation for the original Rome: Total War.
 
 All rights to the original game remain with their respective owners.
+
+## Copyright and Usage
+
+Rome Classic HD is a free, unofficial fan-made project.
+
+Please review the [Copyright and Usage Notice](NOTICE.md) for information regarding personal use, redistribution and third-party intellectual property.
