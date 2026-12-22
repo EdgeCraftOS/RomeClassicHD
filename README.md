@@ -46,7 +46,7 @@ Rome Classic HD is primarily a visual remaster. I wanted to revisit the game man
 
 The following elements have deliberately been left unchanged:
 
-- **Faction introduction videos** — the original campaign cinematics remain intact.
+- **Faction introduction videos** — the original campaign cinematics remain intact (Senate Faction Tab video has been enhanced, not remade so eventually i may get into videos).
 - **Gameplay mechanics** — recruitment times, unit statistics, building requirements and the game's economic balance remain unchanged.
 - **Terrain and map textures** — these are left to REX, which has already made considerable improvements in this area.
 
