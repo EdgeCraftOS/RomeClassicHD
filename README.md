@@ -32,9 +32,11 @@ Particular attention has been given to preserving the character of the original 
 
 ![Settlement details and construction options in Arretium](screenshots/construction.png)
 
-Unit recruitment cards have also been remastered alongside their larger information illustrations, maintaining consistency between the two. The Town Watch, for example, retains its familiar red tunic, tall shield and spear in both views.
+The Hastati in Arretium’s recruitment roster carry the same red shield and pair of pila you’ll see in the larger unit illustration.
 
-![Julii recruitment cards in Arretium beside the campaign map](screenshots/recruitment.png)
+![Hastati illustration and statistics beside the Julii recruitment roster in Arretium](screenshots/recruitment.png)
+
+*The zero-turn timer shown here reflects a separate gameplay setting. Rome Classic HD keeps the original recruitment times.*
 
 ### Take command
 
@@ -42,7 +44,7 @@ The visual improvements extend to the battlefield, where the familiar marble int
 
 Terrain and water enhancements are provided by REX.
 
-![Julii cavalry and infantry approaching a coastal settlement with the battle interface visible](screenshots/battle.png)
+![Julii cavalry and infantry on a grassy hillside beneath red standards, with unit cards and battle controls visible](screenshots/battle.png)
 
 ## What stays classic
 
