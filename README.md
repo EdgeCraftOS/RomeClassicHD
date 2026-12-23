@@ -54,12 +54,12 @@ The following elements have deliberately been left unchanged:
 
 The complete mod requires the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)**.
 
-[Download Rome Classic HD — v1.1](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.1)
+[Download Rome Classic HD — v1.2](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.2)
 
-Download **both ZIP files** listed under Assets:
+Download **both ZIP files** to install the complete mod.
 
-- `RomeClassicHD-v1.1-Core.zip`
-- `RomeClassicHD-v1.1-Art.zip`
+- [RomeClassicHD-v1.2-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Core.zip)
+- [RomeClassicHD-v1.2-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Art.zip)
 
 ### Installation
 
