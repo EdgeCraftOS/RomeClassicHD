@@ -1,5 +1,9 @@
 # Rome Classic HD
 
+[![Release v1.2](https://img.shields.io/badge/release-v1.2-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
+[![115+ ZIP downloads](https://img.shields.io/badge/ZIP_downloads-115%2B-73531C)](https://github.com/EdgeCraftOS/RomeClassicHD/releases)
+[![REX required](https://img.shields.io/badge/REX-required-41464B)](https://github.com/Pannoniae/rex)
+
 **A visual remaster of the original Rome: Total War Gold for REX.**
 
 What started as a personal project to improve building and unit artwork quickly led me down the rabbit hole of remastering the entire game's interface. This mod enhances more than **13.000** elements!!!
@@ -72,6 +76,24 @@ If upgrading, back up your saves and move the previous RomeClassicHD folder asid
 5. Launch the game and start a new Imperial Campaign.
 
 To disable the mod, simply remove `-mod:RomeClassicHD` from your launch options.
+
+## Troubleshooting
+
+**The original main menu still appears.**
+
+Check that Steam launches `REX.exe` and that its launch options include `-mod:RomeClassicHD` with the leading hyphen. The first screen should show Roman troops against a red sky. The animated background starts when you enter a submenu.
+
+**Some artwork is missing.**
+
+Extract both Core and Art from the same release into the game directory. Check for `RomeClassicHD/data` beside `RomeClassicHD/script`. If you see `RomeClassicHD/RomeClassicHD/data`, the folder is nested one level too deep.
+
+**The game crashes or looks wrong after an update.**
+
+Back up your saves and move the old mod folder aside. Extract both ZIPs into a fresh folder as described above, then test a new campaign with only Rome Classic HD enabled. If the problem persists, remove the launch argument temporarily and check whether it also happens with REX alone.
+
+## Reporting a bug
+
+[Search existing issues](https://github.com/EdgeCraftOS/RomeClassicHD/issues) or [report a bug](https://github.com/EdgeCraftOS/RomeClassicHD/issues/new?template=bug_report.yml). Include your mod and REX versions, screen resolution and the steps that trigger the problem. A screenshot helps with visual glitches. For crashes, share the relevant lines from `system.log.txt` after removing personal details.
 
 ## Support the Project
 

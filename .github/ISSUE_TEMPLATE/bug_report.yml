@@ -1,0 +1,53 @@
+name: Report a bug
+description: Report a visual glitch, installation problem or crash in Rome Classic HD.
+body:
+  - type: markdown
+    attributes:
+      value: Please check existing issues first. Remove personal information from screenshots and logs before sharing them.
+  - type: input
+    id: version
+    attributes:
+      label: Rome Classic HD and REX versions
+      placeholder: "Rome Classic HD v1.2, REX v1.63 x64"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and screen resolution
+      description: Include your Proton version if you use it.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Installation or launch
+        - Main menu or loading screen
+        - Campaign map or settlement
+        - Units, buildings or portraits
+        - Events or videos
+        - Battle
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened and what did you expect?
+      description: For a visual issue, include the faction and the name of the affected unit, building or panel.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps in order. Mention any other mods and whether this was a new campaign or an existing save.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or log excerpts
+      description: Attach a screenshot or paste the relevant lines from system.log.txt. Remove usernames and personal paths first.
