@@ -14,15 +14,6 @@
     <sprite name="CURSOR_RED_RANGE_MOD" x="1" y="100" w="12" h="12" alpha="1"/>
     <sprite name="CURSOR_EXCHANGE" x="229" y="88" w="26" h="26" alpha="1" cursor="1" hotspot_x="13" hotspot_y="13"/>
     <sprite name="CURSOR_PERFORM_ACTION" x="175" y="82" w="24" h="29" alpha="1" cursor="1" hotspot_x="1" hotspot_y="2"/>
-    <sprite name="MISSILE_UPGRADE_GOLD" x="225" y="327" w="9" h="9" alpha="1"/>
-    <sprite name="MISSILE_UPGRADE_SILVER" x="215" y="327" w="9" h="9" alpha="1"/>
-    <sprite name="MISSILE_UPGRADE_BRONZE" x="205" y="327" w="9" h="9" alpha="1"/>
-    <sprite name="SIEGE_UPGRADE_GOLD" x="229" y="337" w="10" h="11" alpha="1"/>
-    <sprite name="SIEGE_UPGRADE_SILVER" x="217" y="337" w="10" h="11" alpha="1"/>
-    <sprite name="SIEGE_UPGRADE_BRONZE" x="205" y="337" w="10" h="11" alpha="1"/>
-    <sprite name="SPEAR_UPGRADE_GOLD" x="222" y="349" w="8" h="13" alpha="1"/>
-    <sprite name="SPEAR_UPGRADE_SILVER" x="213" y="349" w="8" h="13" alpha="1"/>
-    <sprite name="SPEAR_UPGRADE_BRONZE" x="204" y="349" w="8" h="13" alpha="1"/>
     <sprite name="CURSOR_DRAG_SELECT_MODIFIER" x="122" y="93" w="33" h="21" alpha="1"/>
     <sprite name="CURSOR_PICKUP" x="194" y="226" w="28" h="32" alpha="1" cursor="1" hotspot_x="5" hotspot_y="1"/>
     <sprite name="CURSOR_ENTER_SETTLEMENT" x="226" y="216" w="28" h="37" alpha="1" cursor="1" hotspot_x="23" hotspot_y="19"/>
@@ -40,7 +31,6 @@
     <sprite name="POINTER_DOWN" x="96" y="31" w="16" h="28" alpha="1" cursor="1" hotspot_x="7" hotspot_y="27"/>
     <sprite name="EMBARK_CURSOR_MODIFIER" x="138" y="1" w="39" h="25" alpha="1"/>
     <sprite name="DISEMBARK_CURSOR_MODIFIER" x="178" y="1" w="39" h="25" alpha="1"/>
-    <sprite name="BERSERK_STATUS_ICON" x="289" y="170" w="16" h="16" alpha="1"/>
   </page>
   <page file="sharedpage_00.tga" w="348" h="271">
     <sprite name="POINTER_TOP_LEFT" x="183" y="54" w="49" h="52" alpha="1" cursor="1" hotspot_x="1" hotspot_y="3"/>
@@ -122,7 +112,7 @@
     <sprite name="ADVISOR_SPEECH_ONLY_BUTTON_IMAGE" x="546" y="462" w="32" h="32" tw="128" th="128" alpha="1"/>
     <sprite name="ADVISOR_SPEECH_AND_TEXT_BUTTON_IMAGE" x="682" y="462" w="32" h="32" tw="128" th="128" alpha="1"/>
   </page>
-  <page file="re_shared2_controls.tga" w="384" h="276">
+  <page file="re_shared2_controls.tga" w="384" h="336">
     <sprite name="CHECKBOX_BG_GREYED" x="3" y="3" w="24" h="24" tw="96" th="96" alpha="1"/>
     <sprite name="CHECKBOX_BG" x="105" y="3" w="24" h="24" tw="96" th="96" alpha="1"/>
     <sprite name="DOWN_ARROW" x="207" y="3" w="32" h="22" tw="128" th="88" alpha="1"/>
@@ -134,8 +124,8 @@
     <sprite name="SLIDER_DOWN" x="73" y="199" w="15" h="15" tw="60" th="60" alpha="1"/>
     <sprite name="SLIDER_UP" x="139" y="199" w="15" h="14" tw="60" th="56" alpha="1"/>
     <sprite name="CHECKBOX_X" x="205" y="199" w="14" h="14" tw="56" th="56" alpha="1"/>
-    <sprite name="GENERALS_SILVER_STAR" x="267" y="199" w="12" h="13" tw="48" th="52" alpha="1"/>
-    <sprite name="GENERALS_GOLD_STAR" x="321" y="199" w="12" h="13" tw="48" th="52" alpha="1"/>
+    <sprite name="GENERALS_SILVER_STAR" x="4" y="280" w="46" h="13" tw="184" th="52" alpha="1"/>
+    <sprite name="GENERALS_GOLD_STAR" x="196" y="280" w="46" h="13" tw="184" th="52" alpha="1"/>
     <sprite name="SLIDER_VERT" x="3" y="269" w="15" h="1" tw="60" th="4" alpha="1"/>
   </page>
   <page file="re_common.tga" w="1024" h="2028">
@@ -265,6 +255,15 @@
     <sprite name="SPEECH_BUBBLE_LEFT" x="738" y="2002" w="16" h="1" tw="64" th="4" alpha="1"/>
     <sprite name="BEVEL_BORDER_R" x="806" y="2002" w="2" h="1" tw="8" th="4" alpha="1"/>
     <sprite name="BEVEL_BORDER_L" x="818" y="2002" w="2" h="1" tw="8" th="4" alpha="1"/>
+    <sprite name="MISSILE_UPGRADE_GOLD" x="986" y="1734" w="9" h="9" tw="36" th="36" alpha="1"/>
+    <sprite name="MISSILE_UPGRADE_SILVER" x="946" y="1934" w="9" h="9" tw="36" th="36" alpha="1"/>
+    <sprite name="MISSILE_UPGRADE_BRONZE" x="986" y="1934" w="9" h="9" tw="36" th="36" alpha="1"/>
+    <sprite name="SIEGE_UPGRADE_GOLD" x="982" y="1774" w="10" h="11" tw="40" th="44" alpha="1"/>
+    <sprite name="SIEGE_UPGRADE_SILVER" x="874" y="1934" w="10" h="11" tw="40" th="44" alpha="1"/>
+    <sprite name="SIEGE_UPGRADE_BRONZE" x="874" y="1982" w="10" h="11" tw="40" th="44" alpha="1"/>
+    <sprite name="SPEAR_UPGRADE_GOLD" x="918" y="1974" w="8" h="13" tw="32" th="52" alpha="1"/>
+    <sprite name="SPEAR_UPGRADE_SILVER" x="954" y="1974" w="8" h="13" tw="32" th="52" alpha="1"/>
+    <sprite name="SPEAR_UPGRADE_BRONZE" x="990" y="1974" w="8" h="13" tw="32" th="52" alpha="1"/>
   </page>
   <page file="re_campaign_shared2.tga" w="1024" h="664">
     <sprite name="STRAT_CARD_BACKGROUND" x="4" y="4" w="48" h="64" tw="192" th="256" alpha="0"/>
@@ -288,5 +287,8 @@
     <sprite name="CURSOR_NO_MOVE" x="42" y="2" w="23" h="23" alpha="1" cursor="1" hotspot_x="12" hotspot_y="10"/>
     <sprite name="WAYPOINT_MODE_CURSOR_MODIFIER" x="67" y="2" w="16" h="22" alpha="1"/>
     <sprite name="ATTACK_CURSOR_MODIFIER" x="85" y="2" w="22" h="22" alpha="1"/>
+  </page>
+  <page file="re_berserk.tga" w="68" h="68">
+    <sprite name="BERSERK_STATUS_ICON" x="2" y="2" w="16" h="16" tw="64" th="64" alpha="1"/>
   </page>
 </sprite_definitions>
