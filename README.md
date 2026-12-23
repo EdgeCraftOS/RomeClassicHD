@@ -1,7 +1,7 @@
 # Rome Classic HD
 
 [![Release v1.2](https://img.shields.io/badge/release-v1.2-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
-[![115+ ZIP downloads](https://img.shields.io/badge/ZIP_downloads-115%2B-73531C)](https://github.com/EdgeCraftOS/RomeClassicHD/releases)
+[![ZIP downloads](https://img.shields.io/github/downloads/EdgeCraftOS/RomeClassicHD/total?label=ZIP%20downloads&color=73531C)](https://github.com/EdgeCraftOS/RomeClassicHD/releases)
 [![REX required](https://img.shields.io/badge/REX-required-41464B)](https://github.com/Pannoniae/rex)
 
 **A visual remaster of the original Rome: Total War Gold for REX.**
