@@ -62,10 +62,10 @@ The complete mod requires the English Steam edition of **Rome: Total War Gold** 
 
 [Download Rome Classic HD — v1.2](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.2)
 
-Download **both ZIP files** to install the complete mod.
+Download **both ZIP files** to install the complete mod. Together they total **2.67 GB** and take up **3.62 GB** after extraction, excluding the base game and REX.
 
-- [RomeClassicHD-v1.2-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Core.zip)
-- [RomeClassicHD-v1.2-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Art.zip)
+- [RomeClassicHD-v1.2-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Core.zip) — 1.29 GB
+- [RomeClassicHD-v1.2-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Art.zip) — 1.38 GB
 
 ### Installation
 
