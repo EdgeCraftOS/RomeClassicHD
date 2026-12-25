@@ -1,6 +1,6 @@
 # Rome Classic HD
 
-[![Release v1.2](https://img.shields.io/badge/release-v1.2-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
+[![Release v2.0](https://img.shields.io/badge/release-v2.0-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
 [![ZIP downloads](https://img.shields.io/github/downloads/EdgeCraftOS/RomeClassicHD/total?label=ZIP%20downloads&color=73531C)](https://github.com/EdgeCraftOS/RomeClassicHD/releases)
 [![REX required](https://img.shields.io/badge/REX-required-41464B)](https://github.com/Pannoniae/rex)
 
@@ -60,12 +60,12 @@ The following elements have deliberately been left unchanged:
 
 The complete mod requires the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)**.
 
-[Download Rome Classic HD — v1.2](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v1.2)
+[Download Rome Classic HD — v2.0](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v2.0)
 
-Download **both ZIP files** to install the complete mod. Together they total **2.67 GB** and take up **3.62 GB** after extraction, excluding the base game and REX.
+Download **both ZIP files** to install the complete mod. Together they total **2.70 GB** and take up **3.70 GB** after extraction, excluding the base game and REX.
 
-- [RomeClassicHD-v1.2-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Core.zip) — 1.29 GB
-- [RomeClassicHD-v1.2-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v1.2/RomeClassicHD-v1.2-Art.zip) — 1.38 GB
+- [RomeClassicHD-v2.0-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.0/RomeClassicHD-v2.0-Core.zip) — 1.32 GB
+- [RomeClassicHD-v2.0-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.0/RomeClassicHD-v2.0-Art.zip) — 1.38 GB
 
 ### Installation
 
