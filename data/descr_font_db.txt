@@ -8,6 +8,6 @@
 font	tnr			re_display.ttf	22	kerned
 font	tnr_med			re_book.ttf	16	kerned
 font	tnr_sml			re_book.ttf	14	kerned
-font	verdana			re_sans.ttf		18	kerned
-font	verdana_med		re_sans.ttf		14	kerned
-font	verdana_sml		re_sans.ttf		10	kerned
+font	verdana			re_campaign.ttf		18	kerned
+font	verdana_med		re_campaign.ttf		14	kerned
+font	verdana_sml		re_campaign.ttf		10	kerned

@@ -186,14 +186,9 @@
     <sprite name="BUILD_SAPPING" x="290" y="1750" w="17" h="17" tw="68" th="68" alpha="1"/>
     <sprite name="BUILD_RAMS" x="362" y="1750" w="17" h="17" tw="68" th="68" alpha="1"/>
     <sprite name="BUILD_LADDERS" x="434" y="1750" w="17" h="17" tw="68" th="68" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_LINK_LEFT" x="506" y="1750" w="62" h="16" tw="248" th="64" alpha="1"/>
     <sprite name="CARD_WALK" x="758" y="1750" w="18" h="16" tw="72" th="64" alpha="1"/>
     <sprite name="CARD_RUN" x="834" y="1750" w="18" h="16" tw="72" th="64" alpha="1"/>
     <sprite name="UNIT_LINKED_STATUS_ICON" x="910" y="1750" w="16" h="16" tw="64" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_TOP_RIGHT" x="2" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_TOP_LEFT" x="70" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_BOTTOM_RIGHT" x="138" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_BOTTOM_LEFT" x="206" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
     <sprite name="SCROLL_EXPAND_GADGET_DISABLED" x="274" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
     <sprite name="SCROLL_EXPAND_GADGET" x="342" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
     <sprite name="SCROLL_CLOSE_GADGET_DISABLED" x="410" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
@@ -205,8 +200,6 @@
     <sprite name="CARD_FIGHTING_TO_DEATH" x="818" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
     <sprite name="CARD_ATTACKING_MISSILE" x="886" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
     <sprite name="CARD_ATTACKING" x="954" y="1822" w="16" h="16" tw="64" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_TOP" x="2" y="1890" w="1" h="16" tw="4" th="64" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_BOTTOM" x="10" y="1890" w="1" h="16" tw="4" th="64" alpha="1"/>
     <sprite name="NUMERAL_8" x="18" y="1890" w="20" h="11" tw="80" th="44" alpha="1"/>
     <sprite name="NUMERAL_7" x="102" y="1890" w="17" h="11" tw="68" th="44" alpha="1"/>
     <sprite name="NUMERAL_9" x="174" y="1890" w="12" h="11" tw="48" th="44" alpha="1"/>
@@ -251,8 +244,6 @@
     <sprite name="BEVEL_BORDER_BL" x="642" y="2002" w="2" h="2" tw="8" th="8" alpha="1"/>
     <sprite name="BEVEL_BORDER_T" x="654" y="2002" w="1" h="2" tw="4" th="8" alpha="1"/>
     <sprite name="BEVEL_BORDER_B" x="662" y="2002" w="1" h="2" tw="4" th="8" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_RIGHT" x="670" y="2002" w="16" h="1" tw="64" th="4" alpha="1"/>
-    <sprite name="SPEECH_BUBBLE_LEFT" x="738" y="2002" w="16" h="1" tw="64" th="4" alpha="1"/>
     <sprite name="BEVEL_BORDER_R" x="806" y="2002" w="2" h="1" tw="8" th="4" alpha="1"/>
     <sprite name="BEVEL_BORDER_L" x="818" y="2002" w="2" h="1" tw="8" th="4" alpha="1"/>
     <sprite name="MISSILE_UPGRADE_GOLD" x="986" y="1734" w="9" h="9" tw="36" th="36" alpha="1"/>
@@ -290,5 +281,16 @@
   </page>
   <page file="re_berserk.tga" w="68" h="68">
     <sprite name="BERSERK_STATUS_ICON" x="2" y="2" w="16" h="16" tw="64" th="64" alpha="1"/>
+  </page>
+  <page file="re_advisor_reply.tga" w="288" h="224">
+    <sprite name="SPEECH_BUBBLE_TOP_LEFT" x="4" y="4" w="16" h="16" tw="64" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_TOP_RIGHT" x="76" y="4" w="16" h="16" tw="64" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_BOTTOM_LEFT" x="148" y="4" w="16" h="16" tw="64" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_BOTTOM_RIGHT" x="220" y="4" w="16" h="16" tw="64" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_LEFT" x="4" y="76" w="16" h="1" tw="64" th="4" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_RIGHT" x="76" y="76" w="16" h="1" tw="64" th="4" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_TOP" x="148" y="76" w="1" h="16" tw="4" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_BOTTOM" x="160" y="76" w="1" h="16" tw="4" th="64" alpha="1"/>
+    <sprite name="SPEECH_BUBBLE_LINK_LEFT" x="4" y="148" w="62" h="16" tw="248" th="64" alpha="1"/>
   </page>
 </sprite_definitions>
