@@ -1,6 +1,6 @@
 # Rome Classic HD
 
-[![Release v2.0](https://img.shields.io/badge/release-v2.0-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
+[![Release v2.1](https://img.shields.io/badge/release-v2.1-8B1A1A)](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
 [![ZIP downloads](https://img.shields.io/github/downloads/EdgeCraftOS/RomeClassicHD/total?label=ZIP%20downloads&color=73531C)](https://github.com/EdgeCraftOS/RomeClassicHD/releases)
 [![REX required](https://img.shields.io/badge/REX-required-41464B)](https://github.com/Pannoniae/rex)
 
