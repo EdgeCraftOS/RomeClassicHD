@@ -16,7 +16,7 @@ The first change you'll notice is the main menu. The opening screen features a n
 
 ## What’s new in v2.1
 
-Campaign reports now show more HD illustrations with improved timing. Settlement capture and marriage scenes reflect each culture. Ship cards and portraits carry faction colours, and battle maps and wonder videos stay visible when opened.
+Campaign reports now show more HD illustrations with improved timing. Settlement capture and marriage scenes reflect each culture. Ship cards and portraits carry faction colours, and battle maps and wonder videos stay visible when opened. Many events that used to depict Roman artwork for non roman cultures in the original game now show appropriate imaging.
 
 [Read all changes since v2.0](CHANGELOG.md) · [Browse the file comparison](changes-v2.0-to-v2.1.tsv)
 
