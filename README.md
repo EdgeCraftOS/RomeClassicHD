@@ -42,8 +42,6 @@ The Hastati in Arretium’s recruitment roster carry the same red shield and pai
 
 ![Hastati illustration and statistics beside the Julii recruitment roster in Arretium](screenshots/recruitment.png)
 
-*The zero-turn timer shown here reflects a separate gameplay setting. Rome Classic HD keeps the original recruitment times.*
-
 ### Take command
 
 The visual improvements extend to the battlefield, where the familiar marble interface has been given a more detailed finish. The minimap, unit cards, command buttons and various battle indicators have all received similar treatment.
