@@ -14,6 +14,12 @@ The first change you'll notice is the main menu. The opening screen features a n
 
 ![The red and gold main menu with Roman standards and laurel highlights](screenshots/main-menu.png)
 
+## What’s new in v2.1
+
+Campaign reports now show more HD illustrations with improved timing. Settlement capture and marriage scenes reflect each culture. Ship cards and portraits carry faction colours, and battle maps and wonder videos stay visible when opened.
+
+[Read all changes since v2.0](CHANGELOG.md) · [Browse the file comparison](changes-v2.0-to-v2.1.tsv)
+
 ## From faction selection to the battlefield
 
 ### Choose a faction
@@ -58,20 +64,24 @@ The following elements have deliberately been left unchanged:
 
 ## Download and installation
 
-The complete mod requires the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)**.
+[Download Rome Classic HD v2.1 — Full release](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v2.1-full)
 
-[Download Rome Classic HD — v2.0](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v2.0)
+You need the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)** installed separately.
 
-Download **both ZIP files** to install the complete mod. Together they total **2.70 GB** and take up **3.70 GB** after extraction, excluding the base game and REX.
+Download **both ZIPs**. They include the settlement capture hotfix and work without v2.0. Skip GitHub’s automatically generated source archives.
 
-- [RomeClassicHD-v2.0-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.0/RomeClassicHD-v2.0-Core.zip) — 1.32 GB
-- [RomeClassicHD-v2.0-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.0/RomeClassicHD-v2.0-Art.zip) — 1.38 GB
+| Required download | Size |
+| --- | ---: |
+| [RomeClassicHD-v2.1-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/RomeClassicHD-v2.1-Core.zip) | 1.46 GB |
+| [RomeClassicHD-v2.1-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/RomeClassicHD-v2.1-Art.zip) | 1.78 GB |
+
+The downloads total 3.23 GB and extract to approximately 4.28 GB, excluding the game and REX. You can verify your downloads with the [SHA-256 checksums](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/SHA256SUMS.txt).
 
 ### Installation
 
-If upgrading, back up your saves and move the previous RomeClassicHD folder aside first.
+Close the game. If upgrading, back up your saves and move the previous `RomeClassicHD` folder outside the game directory first.
 
-1. Extract both ZIP files into your Rome Total War Gold installation directory. Merge the folders when prompted.
+1. Extract **Core** and then **Art** directly into the Rome Total War Gold directory beside `REX.exe`. Merge the folders when prompted.
 2. Ensure that `REX.exe` sits alongside a single `RomeClassicHD` folder containing `data`, `script` and `preferences`.
 3. In Steam, open **Properties → Launch Options** for the entry that launches REX and add `-mod:RomeClassicHD`.
 4. If your Steam entry launches `RomeTW.exe` instead, add `REX.exe` as a non-Steam game and use that entry.
