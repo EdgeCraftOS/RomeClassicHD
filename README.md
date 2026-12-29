@@ -64,7 +64,7 @@ The following elements have deliberately been left unchanged:
 
 ## Download and installation
 
-[Download Rome Classic HD v2.1 — Full release](https://github.com/EdgeCraftOS/RomeClassicHD/releases/tag/v2.1-full)
+[Download Rome Classic HD v2.1 — Full release](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest)
 
 You need the English Steam edition of **Rome: Total War Gold** and **[REX](https://github.com/Pannoniae/rex)** installed separately.
 
@@ -72,10 +72,10 @@ Download **both ZIPs**. They include the settlement capture hotfix and work with
 
 | Required download | Size |
 | --- | ---: |
-| [RomeClassicHD-v2.1-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/RomeClassicHD-v2.1-Core.zip) | 1.46 GB |
-| [RomeClassicHD-v2.1-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/RomeClassicHD-v2.1-Art.zip) | 1.78 GB |
+| [RomeClassicHD-v2.1-Core.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest/download/RomeClassicHD-v2.1-Core.zip) | 1.46 GB |
+| [RomeClassicHD-v2.1-Art.zip](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest/download/RomeClassicHD-v2.1-Art.zip) | 1.78 GB |
 
-The downloads total 3.23 GB and extract to approximately 4.28 GB, excluding the game and REX. You can verify your downloads with the [SHA-256 checksums](https://github.com/EdgeCraftOS/RomeClassicHD/releases/download/v2.1-full/SHA256SUMS.txt).
+The downloads total 3.23 GB and extract to approximately 4.28 GB, excluding the game and REX. You can verify your downloads with the [SHA-256 checksums](https://github.com/EdgeCraftOS/RomeClassicHD/releases/latest/download/SHA256SUMS.txt).
 
 ### Installation
 
